@@ -17,11 +17,25 @@ const KontaktivoGemini = (() => {
   // ─── API Client ─────────────────────────────────────────
 
   function getApiKey(): string {
+    const userKey = PropertiesService.getUserProperties().getProperty('KONTAKTIVO_GEMINI_API_KEY') || '';
+    if (userKey) return userKey;
     return PropertiesService.getScriptProperties().getProperty('GEMINI_API_KEY') || '';
   }
 
   function setApiKey(key: string): void {
     PropertiesService.getScriptProperties().setProperty('GEMINI_API_KEY', key);
+  }
+
+  function setUserApiKey(key: string): void {
+    PropertiesService.getUserProperties().setProperty('KONTAKTIVO_GEMINI_API_KEY', key);
+  }
+
+  function clearUserApiKey(): void {
+    PropertiesService.getUserProperties().deleteProperty('KONTAKTIVO_GEMINI_API_KEY');
+  }
+
+  function hasUserApiKey(): boolean {
+    return !!PropertiesService.getUserProperties().getProperty('KONTAKTIVO_GEMINI_API_KEY');
   }
 
   function callGemini(prompt: string): string {
@@ -314,6 +328,9 @@ ${content}`;
     isAvailable,
     getApiKey,
     setApiKey,
+    setUserApiKey,
+    clearUserApiKey,
+    hasUserApiKey,
     getThreadContent,
     generateContactContext,
     summarizeConversation,

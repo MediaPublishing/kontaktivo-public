@@ -94,16 +94,16 @@ footer{padding:2rem 0;border-top:1px solid var(--border);font-size:.85rem;color:
 <table>
   <tr><th>Data</th><th>Location</th></tr>
   <tr><td>Contact graph, scores, summaries</td><td>A Google Sheets spreadsheet</td></tr>
-  <tr><td>Gemini API key</td><td>Google Apps Script properties</td></tr>
+  <tr><td>Gemini API key</td><td>Google Apps Script properties; a user-supplied key is stored in that user's properties</td></tr>
   <tr><td>Temporary AI processing</td><td>Google's Gemini API, via the Google Generative Language API</td></tr>
   <tr><td>Optional profile enrichment</td><td>A Cloud Run service operated by the developer</td></tr>
 </table>
 </div>
-<p>The installed version of Kontaktivo is configured by the developer. This includes the Google Sheets spreadsheet used for storage and the Gemini API key stored in the Apps Script properties. If you self-host Kontaktivo, the spreadsheet is created in your own Google Drive and you can configure your own Gemini API key.</p>
+<p>The installed version of Kontaktivo is configured by the developer. This includes the Google Sheets spreadsheet used for storage and the Gemini API key stored in the Apps Script properties. You may optionally enter your own Gemini key in Settings; it is stored in your Apps Script user properties and takes precedence. If you self-host Kontaktivo, the spreadsheet is created in your own Google Drive and you configure your own Gemini API key.</p>
 
 <h2>Google Gemini AI</h2>
 <p>Kontaktivo sends email content to Google's Gemini API to generate conversation summaries and detect follow-up opportunities. This means portions of your email content are processed by Google's AI services on servers outside your Google account. Google's own privacy policies and data handling practices apply to this processing. See <a href="https://ai.google.dev/terms">Google's Generative AI Terms</a>.</p>
-<p>The installed version uses a Gemini API key provided by the developer and stored in the Google Apps Script properties. If you self-host, you provide and manage your own key.</p>
+<p>The installed version defaults to a Gemini API key provided by the developer and stored in the Google Apps Script properties. Users can replace it with their own key in Settings; self-hosted installations use their own key.</p>
 
 <h3>Optional: Public Profile Enrichment (Opt-In)</h3>
 <p>Kontaktivo includes an <strong>optional</strong> profile enrichment feature that discovers public profiles for your contacts. It is <strong>disabled by default</strong> and only runs after you explicitly enable it in Settings.</p>

@@ -34,15 +34,17 @@ Kontaktivo generates:
 | Data | Location |
 |------|----------|
 | Contact graph, scores, summaries | A Google Sheets spreadsheet |
-| Gemini API key | Google Apps Script properties |
+| Gemini API key | Script properties and, when supplied by the user, that user's Apps Script user properties |
 | Temporary AI processing | Google's Gemini API, via the Google Generative Language API |
 | Optional profile enrichment | A Cloud Run service operated by the developer |
 
 The installed version of Kontaktivo is configured by the developer. This
 includes the Google Sheets spreadsheet used for storage and the Gemini API
-key stored in the Apps Script properties. If you self-host Kontaktivo, the
-spreadsheet is created in your own Google Drive and you can configure your
-own Gemini API key.
+key stored in the Apps Script properties. A user may optionally enter their
+own Gemini key in Settings. That key is stored in their Apps Script user
+properties and takes precedence over the developer-provided key. If you
+self-host Kontaktivo, the spreadsheet is created in your own Google Drive and
+you configure your own Gemini API key.
 
 ---
 
@@ -55,9 +57,9 @@ servers outside your Google account. Google's own privacy policies and data
 handling practices apply to this processing. See
 [Google's Generative AI Terms](https://ai.google.dev/terms).
 
-The installed version uses a Gemini API key provided by the developer and
-stored in the Google Apps Script properties. If you self-host, you provide
-and manage your own key.
+The installed version defaults to a Gemini API key provided by the developer
+and stored in the Google Apps Script properties. Users can replace it with
+their own key in Settings; self-hosted installations use their own key.
 
 ---
 

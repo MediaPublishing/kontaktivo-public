@@ -376,6 +376,7 @@ function buildEmptyStateCard(): GoogleAppsScript.Card_Service.Card {
 
 function buildSettingsCard(): GoogleAppsScript.Card_Service.Card {
   const localeOverride = KontaktivoI18n.getLocaleOverride();
+  const hasUserGeminiKey = KontaktivoGemini.hasUserApiKey();
   const enrichEnabled = KontaktivoEnrichment.isEnabled();
   const autoNightly = KontaktivoEnrichment.isAutoNightly();
   const threshold = KontaktivoEnrichment.getThreshold();
@@ -389,6 +390,17 @@ function buildSettingsCard(): GoogleAppsScript.Card_Service.Card {
         .addItem(T('settings.auto_detect'), 'auto', localeOverride === 'auto')
         .addItem(T('settings.language_de'), 'de', localeOverride === 'de')
         .addItem(T('settings.language_en'), 'en', localeOverride === 'en')
+    )
+    .addWidget(
+      CardService.newTextInput()
+        .setFieldName('gemini_api_key')
+        .setTitle(T('settings.gemini_key'))
+        .setHint(T('settings.gemini_key_hint'))
+    )
+    .addWidget(
+      CardService.newTextParagraph().setText(
+        T(hasUserGeminiKey ? 'settings.gemini_active' : 'settings.gemini_shared')
+      )
     )
     .addWidget(
       CardService.newSelectionInput()
@@ -540,6 +552,11 @@ function onSaveSettings(e: GoogleAppsScript.Addons.EventObject): GoogleAppsScrip
     KontaktivoI18n.setLocale(locale);
   } else {
     KontaktivoI18n.clearLocaleOverride();
+  }
+
+  const userGeminiKey = getFormInputFirstValue(e, 'gemini_api_key').trim();
+  if (userGeminiKey) {
+    KontaktivoGemini.setUserApiKey(userGeminiKey);
   }
 
   KontaktivoEnrichment.setEnabled(getFormInputValues(e, 'enrich_enabled').indexOf('true') !== -1);

@@ -160,6 +160,22 @@ const KontaktivoI18n = (() => {
     'settings.open': { en: 'Settings', de: 'Einstellungen' },
     'settings.language_de': { en: 'German', de: 'Deutsch' },
     'settings.language_en': { en: 'English', de: 'Englisch' },
+    'settings.gemini_key': {
+      en: 'Your Gemini API key (optional)',
+      de: 'Dein Gemini-API-Key (optional)',
+    },
+    'settings.gemini_key_hint': {
+      en: 'Uses your key and quota instead of the developer-provided key. Saved only in your user settings.',
+      de: 'Nutzt deinen Key und dein Kontingent statt des vom Entwickler bereitgestellten Keys. Wird nur in deinen Nutzereinstellungen gespeichert.',
+    },
+    'settings.gemini_active': {
+      en: 'Gemini key: your own',
+      de: 'Gemini-Key: eigener',
+    },
+    'settings.gemini_shared': {
+      en: 'Gemini key: developer provided',
+      de: 'Gemini-Key: Entwickler',
+    },
     'settings.auto_nightly': {
       en: 'Run enrichment nightly',
       de: 'Anreicherung nachts automatisch ausführen',

@@ -66,9 +66,10 @@ incomplete, or inappropriate. Always review them before acting.
 - **Backup:** while your data lives in Google Sheets (which has version
   history), maintaining backups of important data is your responsibility.
 
-In the installed version, the developer provides the Gemini API key. If you
-self-host Kontaktivo, you can provide your own key and are responsible for
-its usage and any associated costs.
+In the installed version, the developer provides the default Gemini API key.
+You can enter your own key in Settings and are then responsible for its usage
+and any associated costs. If you self-host Kontaktivo, you provide and manage
+your own key.
 
 ---
 
