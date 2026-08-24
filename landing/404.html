@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found — Kontaktivo</title>
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://kontaktivo.pages.dev/404.html">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%230D9488'/><text x='16' y='22' text-anchor='middle' font-size='18' font-weight='700' fill='white' font-family='system-ui'>K</text></svg>">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --teal:oklch(0.55 0.14 175);
+  --teal-light:oklch(0.92 0.04 175);
+  --ink:oklch(0.20 0.02 250);
+  --ink-soft:oklch(0.40 0.01 250);
+  --bg:oklch(0.985 0.003 250);
+  --surface:oklch(0.975 0.004 250);
+  --border:oklch(0.88 0.005 250);
+  --display:'Bricolage Grotesque',system-ui,sans-serif;
+  --body:'Figtree',system-ui,sans-serif;
+}
+@media(prefers-color-scheme:dark){
+  :root{
+    --ink:oklch(0.92 0.01 250);
+    --ink-soft:oklch(0.65 0.01 250);
+    --bg:oklch(0.13 0.015 250);
+    --surface:oklch(0.18 0.015 250);
+    --border:oklch(0.25 0.005 250);
+    --teal-light:oklch(0.25 0.06 175);
+  }
+}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);min-height:100vh;display:grid;place-items:center;padding:1.5rem;line-height:1.6}
+.card{max-width:34rem;width:100%;text-align:center;background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:clamp(2rem,6vw,3rem)}
+.code{font-family:var(--display);font-size:clamp(3rem,12vw,5rem);font-weight:800;color:var(--teal);line-height:1}
+h1{font-family:var(--display);font-size:clamp(1.35rem,4vw,1.8rem);line-height:1.25;margin:.75rem 0 .5rem}
+p{color:var(--ink-soft);max-width:42ch;margin-inline:auto}
+.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:.65rem;margin-top:1.75rem}
+a{display:inline-flex;align-items:center;justify-content:center;min-height:2.85rem;padding:.8rem 1.15rem;border-radius:8px;text-decoration:none;font-weight:600}
+.primary{background:var(--teal);color:white}
+.secondary{background:transparent;color:var(--ink);border:1px solid var(--border)}
+@media(max-width:380px){.actions{width:100%}.actions a{width:100%}}
+</style>
+</head>
+<body>
+<main class="card">
+  <div class="code">404</div>
+  <h1>This page does not exist.</h1>
+  <p>The link may be outdated or mistyped.</p>
+  <nav class="actions" aria-label="Helpful links">
+    <a class="primary" href="/">Go to Kontaktivo</a>
+    <a class="secondary" href="/de/">Deutsch</a>
+    <a class="secondary" href="https://github.com/MediaPublishing/kontaktivo-public">GitHub</a>
+  </nav>
+</main>
+</body>
+</html>
