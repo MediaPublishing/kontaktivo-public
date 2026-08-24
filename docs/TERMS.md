@@ -30,7 +30,7 @@ developer-operated Cloud Run service. See the
 
 Kontaktivo is free software. There is no cost, no subscription, and no
 premium tier. The source code is available at
-[github.com/MediaPublishing/kontaktivo](https://github.com/MediaPublishing/kontaktivo).
+[github.com/MediaPublishing/kontaktivo-public](https://github.com/MediaPublishing/kontaktivo-public).
 
 ---
 

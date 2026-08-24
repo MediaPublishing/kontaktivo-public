@@ -6,7 +6,7 @@ Kontaktivo is a free Google Workspace Add-on that turns Gmail activity into a
 relationship graph. It scores contacts, surfaces follow-ups, prepares meeting
 context and adds AI-generated summaries through Google Gemini.
 
-- [Download the current source](https://github.com/MediaPublishing/kontaktivo/archive/refs/heads/main.zip)
+- [Download the current source](https://github.com/MediaPublishing/kontaktivo-public/archive/refs/heads/main.zip)
 - [Read the setup guide](#setup)
 - [Privacy policy](docs/PRIVACY.md)
 - [Terms of service](docs/TERMS.md)
@@ -48,7 +48,7 @@ See [docs/PRIVACY.md](docs/PRIVACY.md) for the full data flow.
 Download and unpack the source, or clone it:
 
 ```bash
-git clone https://github.com/MediaPublishing/kontaktivo.git
+git clone https://github.com/MediaPublishing/kontaktivo-public.git
 cd kontaktivo
 npm install
 npx tsc
