@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontaktivo — Personal CRM for Gmail</title>
+<meta name="description" content="Your Gmail already knows your network. Kontaktivo makes it actionable. Free source-available Gmail Add-on for relationship intelligence.">
+<meta property="og:title" content="Kontaktivo — Personal CRM for Gmail">
+<meta property="og:description" content="AI-powered relationship intelligence right inside your inbox. Free Gmail Add-on with source available on GitHub.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kontaktivo.pages.dev/">
+<meta property="og:image" content="https://kontaktivo.pages.dev/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://kontaktivo.pages.dev/">
+<link rel="alternate" hreflang="en" href="https://kontaktivo.pages.dev/">
+<link rel="alternate" hreflang="de" href="https://kontaktivo.pages.dev/de/">
+<link rel="alternate" hreflang="x-default" href="https://kontaktivo.pages.dev/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%230D9488'/><text x='16' y='22' text-anchor='middle' font-size='18' font-weight='700' fill='white' font-family='system-ui'>K</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --teal:oklch(0.55 0.14 175);
+  --teal-light:oklch(0.92 0.04 175);
+  --teal-dark:oklch(0.35 0.10 175);
+  --orange:oklch(0.75 0.16 75);
+  --orange-light:oklch(0.94 0.04 75);
+  --ink:oklch(0.20 0.02 250);
+  --ink-soft:oklch(0.40 0.01 250);
+  --bg:oklch(0.985 0.003 250);
+  --bg-alt:oklch(0.965 0.005 175);
+  --surface:oklch(0.975 0.004 250);
+  --display:'Bricolage Grotesque',system-ui,sans-serif;
+  --body:'Figtree',system-ui,sans-serif;
+}
+@media(prefers-color-scheme:dark){
+  :root{
+    --ink:oklch(0.92 0.01 250);
+    --ink-soft:oklch(0.65 0.01 250);
+    --bg:oklch(0.13 0.015 250);
+    --bg-alt:oklch(0.17 0.02 175);
+    --surface:oklch(0.18 0.015 250);
+    --teal-light:oklch(0.25 0.06 175);
+  }
+}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.65;font-size:clamp(1rem,0.95rem + 0.25vw,1.125rem);overflow-x:hidden}
+h1,h2,h3{font-family:var(--display);line-height:1.15;letter-spacing:-0.02em}
+a{color:var(--teal);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* Layout */
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(1.25rem,4vw,3rem)}
+
+/* === HERO === */
+.hero{padding:clamp(5rem,12vh,8rem) 0 clamp(3rem,8vh,5rem);position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-40%;right:-20%;width:60vw;height:60vw;border-radius:50%;background:radial-gradient(circle,oklch(0.55 0.14 175 / 0.08),transparent 70%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:2rem;align-items:center}
+@media(min-width:768px){.hero-grid{grid-template-columns:1.1fr 0.9fr}}
+.hero h1{font-size:clamp(2.4rem,5vw,3.8rem);font-weight:800;color:var(--ink);margin-bottom:1rem}
+.hero h1 span{color:var(--teal)}
+.hero p{font-size:clamp(1.05rem,1.5vw,1.25rem);color:var(--ink-soft);max-width:54ch;margin-bottom:2rem;line-height:1.6}
+.hero-actions{display:flex;flex-wrap:wrap;gap:0.75rem}
+.btn{display:inline-flex;align-items:center;gap:0.5rem;padding:0.85rem 1.75rem;border-radius:8px;font-family:var(--body);font-weight:600;font-size:0.95rem;transition:transform 0.2s cubic-bezier(0.16,1,0.3,1),box-shadow 0.2s}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn-primary{background:var(--teal);color:oklch(0.99 0 0);box-shadow:0 2px 8px oklch(0.55 0.14 175 / 0.25)}
+.btn-primary:hover{box-shadow:0 4px 16px oklch(0.55 0.14 175 / 0.35)}
+.btn-secondary{background:var(--surface);color:var(--ink);border:1.5px solid oklch(0.80 0.01 250)}
+.btn-secondary:hover{border-color:var(--teal)}
+
+/* Hero visual */
+.hero-visual{position:relative;display:flex;justify-content:center}
+.sidebar-mock{background:var(--surface);border:1.5px solid oklch(0.85 0.01 250);border-radius:12px;padding:1.5rem;width:100%;max-width:320px;box-shadow:0 8px 30px oklch(0.20 0.02 250 / 0.08)}
+@media(prefers-color-scheme:dark){.sidebar-mock{border-color:oklch(0.30 0.01 250);box-shadow:0 8px 30px oklch(0 0 0 / 0.3)}}
+.sidebar-mock h3{font-size:0.85rem;font-weight:600;color:var(--ink-soft);margin-bottom:1rem;letter-spacing:0.02em;text-transform:uppercase}
+.mock-item{display:flex;align-items:flex-start;gap:0.65rem;padding:0.7rem 0;border-bottom:1px solid oklch(0.88 0.005 250)}
+@media(prefers-color-scheme:dark){.mock-item{border-color:oklch(0.25 0.005 250)}}
+.mock-item:last-child{border:none}
+.mock-emoji{font-size:1.1rem;line-height:1.4}
+.mock-name{font-weight:600;font-size:0.9rem}
+.mock-ctx{font-size:0.78rem;color:var(--ink-soft);margin-top:0.15rem;line-height:1.4}
+
+/* === PROBLEM === */
+.problem{padding:clamp(4rem,8vh,6rem) 0;background:var(--bg-alt)}
+.problem h2{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:700;margin-bottom:0.5rem}
+.problem>div>p{color:var(--ink-soft);max-width:48ch;margin-bottom:2.5rem}
+.pain-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem}
+.pain{padding:1.5rem;background:var(--bg);border-radius:10px}
+.pain-icon{font-size:1.6rem;margin-bottom:0.75rem}
+.pain h3{font-size:1rem;font-weight:700;margin-bottom:0.4rem}
+.pain p{font-size:0.9rem;color:var(--ink-soft);line-height:1.55}
+
+/* === HOW IT WORKS === */
+.how{padding:clamp(4rem,8vh,6rem) 0}
+.how h2{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:700;margin-bottom:2.5rem}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:2rem;counter-reset:step}
+.step{counter-increment:step;position:relative;padding-left:3.5rem}
+.step::before{content:counter(step);position:absolute;left:0;top:0;width:2.5rem;height:2.5rem;display:flex;align-items:center;justify-content:center;background:var(--teal);color:oklch(0.99 0 0);font-family:var(--display);font-weight:700;font-size:1.1rem;border-radius:50%}
+.step h3{font-size:1.05rem;font-weight:700;margin-bottom:0.3rem}
+.step p{font-size:0.9rem;color:var(--ink-soft);line-height:1.55}
+
+/* === FEATURES === */
+.features{padding:clamp(4rem,8vh,6rem) 0;background:var(--bg-alt)}
+.features h2{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:700;margin-bottom:0.5rem}
+.features>div>p{color:var(--ink-soft);max-width:48ch;margin-bottom:2.5rem}
+.feat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.25rem}
+.feat{padding:1.5rem;background:var(--bg);border-radius:10px;transition:box-shadow 0.25s cubic-bezier(0.16,1,0.3,1)}
+.feat:hover{box-shadow:0 4px 20px oklch(0.55 0.14 175 / 0.08)}
+.feat-icon{display:inline-flex;align-items:center;justify-content:center;width:2.5rem;height:2.5rem;border-radius:8px;background:var(--teal-light);margin-bottom:0.75rem;font-size:1.2rem}
+.feat h3{font-size:1rem;font-weight:700;margin-bottom:0.3rem}
+.feat p{font-size:0.9rem;color:var(--ink-soft);line-height:1.55}
+
+/* === TRUST === */
+.trust{padding:clamp(3rem,6vh,5rem) 0}
+.trust-box{background:linear-gradient(135deg,var(--teal-light),var(--bg-alt));border-radius:14px;padding:clamp(2rem,4vw,3rem);display:grid;grid-template-columns:auto 1fr;gap:1.5rem;align-items:center}
+@media(max-width:600px){.trust-box{grid-template-columns:1fr;text-align:center}}
+.trust-icon{font-size:2.5rem}
+.trust-box h2{font-size:clamp(1.2rem,2vw,1.5rem);font-weight:700;margin-bottom:0.3rem}
+.trust-box p{color:var(--ink-soft);font-size:0.95rem;max-width:52ch;line-height:1.55}
+
+/* === CTA === */
+.cta{padding:clamp(4rem,8vh,6rem) 0;text-align:center}
+.cta h2{font-size:clamp(1.8rem,3.5vw,2.6rem);font-weight:800;margin-bottom:0.75rem}
+.cta p{color:var(--ink-soft);font-size:1.05rem;margin-bottom:2rem;max-width:42ch;margin-left:auto;margin-right:auto}
+.cta .hero-actions{justify-content:center}
+
+/* === FOOTER === */
+footer{padding:2rem 0;border-top:1px solid oklch(0.88 0.005 250)}
+@media(prefers-color-scheme:dark){footer{border-color:oklch(0.25 0.005 250)}}
+.footer-inner{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;font-size:0.85rem;color:var(--ink-soft)}
+.footer-links{display:flex;gap:1.5rem}
+.footer-links a{color:var(--ink-soft)}
+.footer-links a:hover{color:var(--teal)}
+
+/* === SCROLL REVEAL === */
+@media(prefers-reduced-motion:no-preference){
+  .reveal{opacity:0;transform:translateY(20px);transition:opacity 0.6s cubic-bezier(0.16,1,0.3,1),transform 0.6s cubic-bezier(0.16,1,0.3,1)}
+  .reveal.visible{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="lang-switch" role="navigation" aria-label="Language" style="position:fixed;top:1rem;right:1rem;z-index:100;display:flex;gap:.25rem;background:var(--surface);border-radius:100px;padding:.25rem;box-shadow:0 1px 4px rgba(0,0,0,.08)">
+  <a href="/" style="padding:.35rem .75rem;border-radius:100px;background:var(--teal);color:#fff;font-weight:600;font-size:.85rem;text-decoration:none">EN</a>
+  <a href="/de/" style="padding:.35rem .75rem;border-radius:100px;color:var(--ink-soft);font-weight:600;font-size:.85rem;text-decoration:none">DE</a>
+</div>
+
+
+<!-- HERO -->
+<section class="hero">
+<div class="wrap hero-grid">
+  <div>
+    <h1>Your Gmail already knows your network.<br><span>Make it actionable.</span></h1>
+    <p>Kontaktivo scans your email conversations, scores every relationship, and tells you exactly who needs your attention, why, and what to say. All inside Gmail.</p>
+    <div class="hero-actions">
+      <a href="https://github.com/MediaPublishing/kontaktivo/archive/refs/heads/main.zip" class="btn btn-primary">Download Kontaktivo</a>
+      <a href="#setup" class="btn btn-secondary">View setup guide</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="sidebar-mock">
+      <h3>6 contacts need attention</h3>
+      <div class="mock-item">
+        <span class="mock-emoji">&#x1F525;</span>
+        <div>
+          <div class="mock-name">Sarah C.</div>
+          <div class="mock-ctx">14d since your last reply. She asked about pricing for a team rollout.</div>
+        </div>
+      </div>
+      <div class="mock-item">
+        <span class="mock-emoji">&#x2B50;</span>
+        <div>
+          <div class="mock-name">Alex M.</div>
+          <div class="mock-ctx">7d waiting. Re: Proposal review pending</div>
+        </div>
+      </div>
+      <div class="mock-item">
+        <span class="mock-emoji">&#x2600;&#xFE0F;</span>
+        <div>
+          <div class="mock-name">Jordan L.</div>
+          <div class="mock-ctx">11d. Reconnect about intro request</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- PROBLEM -->
+<section class="problem">
+<div class="wrap reveal">
+  <h2>Good relationships decay silently</h2>
+  <p>You're busy building. Meanwhile, your network is slipping through the cracks.</p>
+  <div class="pain-grid">
+    <div class="pain">
+      <div class="pain-icon">&#x1F6A8;</div>
+      <h3>Forgotten follow-ups</h3>
+      <p>Someone replied two weeks ago. You meant to respond. You didn't. The thread is buried under 200 newer emails.</p>
+    </div>
+    <div class="pain">
+      <div class="pain-icon">&#x1F9CA;</div>
+      <h3>Lost context</h3>
+      <p>You open an email and can't remember: what did we discuss? What's open? Who even is this person?</p>
+    </div>
+    <div class="pain">
+      <div class="pain-icon">&#x1F4C9;</div>
+      <h3>Silent decay</h3>
+      <p>Your most valuable contacts slowly go cold. No alert, no nudge. By the time you notice, it's been months.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how">
+<div class="wrap reveal">
+<h2 id="setup">Three minutes to set up. Runs forever.</h2>
+  <div class="steps">
+    <div class="step">
+      <h3>Get and deploy the add-on</h3>
+      <p>Download the source, create your own Apps Script deployment, connect your Gemini key and install it in Gmail. No sign-up form or credit card.</p>
+    </div>
+    <div class="step">
+      <h3>Kontaktivo scans your inbox</h3>
+      <p>It reads your sent mail (and only yours) to build a relationship graph. Gemini AI adds context: topics, open actions, conversation quality.</p>
+    </div>
+    <div class="step">
+      <h3>Open Gmail, see who needs you</h3>
+      <p>The sidebar shows your top contacts to reach out to, with the reason and a one-click reply. Plus meeting prep and a weekly digest.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+<div class="wrap reveal">
+  <h2>Everything you need, nothing you don't</h2>
+  <p>No dashboards to check. No data to enter. Just open Gmail.</p>
+  <div class="feat-grid">
+    <div class="feat">
+      <div class="feat-icon">&#x1F9E0;</div>
+      <h3>AI relationship context</h3>
+      <p>Gemini reads your conversations and tells you: who this person is, what you've discussed, and what's still open.</p>
+    </div>
+    <div class="feat">
+      <div class="feat-icon">&#x1F514;</div>
+      <h3>Smart follow-up alerts</h3>
+      <p>Proactive nudges when someone's waiting for your reply, when a relationship is decaying, or when an important contact goes quiet.</p>
+    </div>
+    <div class="feat">
+      <div class="feat-icon">&#x1F4C5;</div>
+      <h3>Meeting prep</h3>
+      <p>The evening before a meeting, Kontaktivo pulls context on every attendee: your history, their topics, what to bring up.</p>
+    </div>
+    <div class="feat">
+      <div class="feat-icon">&#x1F4E8;</div>
+      <h3>Weekly digest</h3>
+      <p>Every Monday morning: who needs attention this week, which relationships improved or declined, and your network health score.</p>
+    </div>
+    <div class="feat">
+      <div class="feat-icon">&#x1F512;</div>
+      <h3>Privacy first</h3>
+      <p>Your email data is processed by Google services: Gmail, Sheets, Calendar and Gemini AI. No cookies, no analytics, no tracking. Optional profile enrichment is off by default.</p>
+    </div>
+    <div class="feat">
+      <div class="feat-icon">&#x1F4B0;</div>
+      <h3>Zero cost</h3>
+      <p>Runs on Google services: Apps Script, Sheets, Gemini free tier. $0/month. No premium tier.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- TRUST -->
+<section class="trust">
+<div class="wrap reveal">
+  <div class="trust-box">
+    <div class="trust-icon">&#x1F6E1;&#xFE0F;</div>
+    <div>
+      <h2>Your emails are processed by Google's Gemini AI</h2>
+      <p>Kontaktivo uses Google's Gemini AI to summarize conversations and surface follow-ups. The optional enrichment feature, off by default, sends only a contact's name and email to a developer-operated service. No cookies, no analytics, no tracking. Delete your spreadsheet to remove stored data.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+<div class="wrap reveal">
+  <h2>Start maintaining your network<br>in the next 3 minutes</h2>
+  <p>Free. Source available on GitHub. No credit card. No sign-up form.</p>
+  <div class="hero-actions">
+    <a href="https://github.com/MediaPublishing/kontaktivo/archive/refs/heads/main.zip" class="btn btn-primary">Download Kontaktivo</a>
+    <a href="#setup" class="btn btn-secondary">Read setup guide</a>
+  </div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<div class="wrap footer-inner">
+  <div>Kontaktivo</div>
+  <div class="footer-links">
+    <a href="https://github.com/MediaPublishing/kontaktivo">GitHub</a>
+    <a href="/privacy/">Privacy</a>
+    <a href="/terms/">Terms</a>
+  </div>
+</div>
+</footer>
+
+<script>
+// Scroll reveal (lightweight, no library)
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}})},{threshold:0.15});
+  document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+}
+</script>
+</body>
+</html>

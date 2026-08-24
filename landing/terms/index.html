@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Service — Kontaktivo</title>
+<meta name="description" content="Terms of service for Kontaktivo, the free open-source Gmail Add-on Personal CRM.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://kontaktivo.pages.dev/terms/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%230D9488'/><text x='16' y='22' text-anchor='middle' font-size='18' font-weight='700' fill='white' font-family='system-ui'>K</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --teal:oklch(0.55 0.14 175);
+  --teal-light:oklch(0.92 0.04 175);
+  --ink:oklch(0.20 0.02 250);
+  --ink-soft:oklch(0.40 0.01 250);
+  --bg:oklch(0.985 0.003 250);
+  --bg-alt:oklch(0.965 0.005 175);
+  --surface:oklch(0.975 0.004 250);
+  --border:oklch(0.88 0.005 250);
+  --display:'Bricolage Grotesque',system-ui,sans-serif;
+  --body:'Figtree',system-ui,sans-serif;
+}
+@media(prefers-color-scheme:dark){
+  :root{
+    --ink:oklch(0.92 0.01 250);
+    --ink-soft:oklch(0.65 0.01 250);
+    --bg:oklch(0.13 0.015 250);
+    --bg-alt:oklch(0.17 0.02 175);
+    --surface:oklch(0.18 0.015 250);
+    --border:oklch(0.25 0.005 250);
+    --teal-light:oklch(0.25 0.06 175);
+  }
+}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.65;font-size:1rem}
+.wrap{max-width:760px;margin:0 auto;padding:0 clamp(1.25rem,4vw,3rem)}
+a{color:var(--teal);text-decoration:none}
+a:hover{text-decoration:underline}
+header{padding:1.25rem 0;border-bottom:1px solid var(--border)}
+.header-inner{display:flex;justify-content:space-between;align-items:center}
+.brand{font-family:var(--display);font-weight:700;font-size:1.1rem;color:var(--ink)}
+main{padding:clamp(2.5rem,6vh,4rem) 0 clamp(3rem,8vh,5rem)}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(1.8rem,3.5vw,2.4rem);letter-spacing:-0.02em;line-height:1.15;margin-bottom:.5rem}
+.updated{color:var(--ink-soft);font-size:.9rem;margin-bottom:2rem}
+h2{font-family:var(--display);font-weight:600;font-size:1.35rem;letter-spacing:-0.01em;margin:2.25rem 0 .75rem}
+p{margin-bottom:1rem;color:var(--ink)}
+ul{margin:0 0 1rem 1.25rem}
+li{margin-bottom:.4rem}
+.callout{background:var(--teal-light);border-radius:10px;padding:1rem 1.25rem;margin-bottom:1rem}
+footer{padding:2rem 0;border-top:1px solid var(--border);font-size:.85rem;color:var(--ink-soft)}
+.footer-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+.footer-links{display:flex;gap:1.5rem}
+.footer-links a{color:var(--ink-soft)}
+.footer-links a:hover{color:var(--teal)}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap header-inner">
+  <a class="brand" href="/">Kontaktivo</a>
+  <nav class="footer-links"><a href="/">Home</a><a href="/privacy/">Privacy</a></nav>
+</div>
+</header>
+
+<main>
+<div class="wrap">
+<h1>Terms of Service</h1>
+<p class="updated">Last updated: August 11, 2026</p>
+
+<p>These terms govern your use of Kontaktivo, a free Gmail Add-on Personal CRM developed by Reto Stuber.</p>
+
+<h2>Acceptance</h2>
+<p>By installing or using Kontaktivo, you agree to these terms. If you don't agree, uninstall the add-on.</p>
+
+<h2>What Kontaktivo Is</h2>
+<p>Kontaktivo is a free Gmail Add-on that helps you track and manage professional relationships. It reads your email, scores relationships, stores data in a Google Sheets spreadsheet, and uses Google's Gemini AI for summaries and follow-up detection. An optional, disabled-by-default enrichment feature sends contact names and email addresses to a developer-operated Cloud Run service. See the <a href="/privacy/">Privacy Policy</a> for details.</p>
+
+<h2>License and Cost</h2>
+<p>Kontaktivo is free software. There is no cost, no subscription, and no premium tier. The source code is available from the developer while the public repository decision is pending.</p>
+
+<h2>No Warranty</h2>
+<p>Kontaktivo is provided <strong>"as is"</strong> without warranty of any kind, express or implied, including but not limited to:</p>
+<ul>
+  <li>Fitness for a particular purpose</li>
+  <li>Accuracy of relationship scores or AI-generated summaries</li>
+  <li>Uninterrupted or error-free operation</li>
+  <li>Compatibility with future Google API changes</li>
+</ul>
+<p>AI-generated summaries and follow-up suggestions may be inaccurate, incomplete, or inappropriate. Always review them before acting.</p>
+
+<h2>Your Responsibilities</h2>
+<ul>
+  <li><strong>Your Google account security</strong> — Kontaktivo relies on your account's security. Use strong passwords, enable 2FA, and follow Google's security recommendations.</li>
+  <li><strong>OAuth permissions</strong> — you voluntarily grant the requested permissions during installation. You understand what access you are providing (see <a href="/privacy/">Privacy Policy</a> for details).</li>
+  <li><strong>Optional enrichment</strong> — if you enable profile enrichment, you consent to sending contact names and email addresses to the developer-operated service described in the Privacy Policy.</li>
+  <li><strong>Compliance with laws</strong> — you agree to use Kontaktivo in compliance with applicable laws, including data protection regulations in your jurisdiction.</li>
+  <li><strong>Backup</strong> — while your data lives in Google Sheets (which has version history), maintaining backups of important data is your responsibility.</li>
+</ul>
+<p>In the installed version, the developer provides the Gemini API key. If you self-host Kontaktivo, you can provide your own key and are responsible for its usage and any associated costs.</p>
+
+<h2>Limitation of Liability</h2>
+<p>To the maximum extent permitted by law, the developer shall not be liable for any:</p>
+<ul>
+  <li>Loss of data</li>
+  <li>Loss of business or revenue</li>
+  <li>Indirect, incidental, or consequential damages</li>
+  <li>Damages arising from Google API changes, outages, or policy changes</li>
+  <li>Damages arising from AI-generated content (summaries, suggestions)</li>
+  <li>Unauthorized access to your Google account</li>
+</ul>
+<p><strong>Total liability is limited to zero dollars ($0)</strong> — this is free software with no revenue.</p>
+
+<h2>Third-Party Services</h2>
+<p>Kontaktivo depends on Google services (Gmail, Google Sheets, Google Calendar, Gemini API) and, if you enable enrichment, on a Cloud Run service operated by the developer. These services have their own terms:</p>
+<ul>
+  <li><a href="https://policies.google.com/terms">Google Terms of Service</a></li>
+  <li><a href="https://developers.google.com/terms">Google API Terms</a></li>
+  <li><a href="https://ai.google.dev/terms">Gemini API Terms</a></li>
+</ul>
+<p>The developer is not responsible for changes, outages, or policy changes by Google that affect Kontaktivo's functionality.</p>
+
+<h2>Termination</h2>
+<p>You can stop using Kontaktivo at any time by uninstalling the add-on and deleting the spreadsheet. No notice required, no penalties, no data held hostage.</p>
+<p>The developer may discontinue the project at any time without obligation to maintain, update, or support it.</p>
+
+<h2>Changes to These Terms</h2>
+<p>These terms may be updated. Changes will be posted to the project repository. Continued use after changes constitutes acceptance. If you disagree with updated terms, uninstall the add-on.</p>
+
+<h2>Governing Law</h2>
+<p>These terms are governed by the laws of the State of New York, United States of America, without regard to conflict of law principles.</p>
+
+<h2>Contact</h2>
+<p><strong>Developer:</strong> Reto Stuber<br><strong>Email:</strong> webonomy@gmail.com<br><strong>Location:</strong> Brooklyn, NY, USA</p>
+
+<h2>Summary (Not Legally Binding)</h2>
+<div class="callout">In plain language: Kontaktivo is a free tool. It uses Google services, including Gemini AI for email summaries. An optional enrichment feature is off by default and sends contact names and email addresses to a developer-operated service. You can leave anytime by uninstalling and deleting the spreadsheet.</div>
+</div>
+</main>
+
+<footer>
+<div class="wrap footer-inner">
+  <div>Kontaktivo</div>
+  <div class="footer-links">
+    <a href="https://github.com/MediaPublishing/kontaktivo">GitHub</a>
+    <a href="/privacy/">Privacy</a>
+    <a href="/terms/">Terms</a>
+  </div>
+</div>
+</footer>
+</body>
+</html>

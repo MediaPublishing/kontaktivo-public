@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# clasp (contains user-specific scriptId)
+.clasp.json
+.clasprc.json
+
+# Build output (compiled JS, regenerated from src/)
+build/
+
+# Environment
+.env
+.env.*
+
+# OS
+.DS_Store
+
+# Sheets DB ID (user-specific)
+.sheet-id
+
+# Scripts with potential secrets
+scripts/
+
+# Remotion render artifacts (large MP4 — not in repo)
+marketing/out/
+marketing/node_modules/
+docs/goals/*/notes/runlog*.txt
+docs/goals/*/notes/final-message*.md

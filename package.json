@@ -1,0 +1,23 @@
+{
+  "name": "kontaktivo",
+  "version": "1.0.0",
+  "description": "Personal CRM for Gmail. A Google Workspace Add-on that shows relationship intelligence right inside your inbox.",
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc --noEmit"
+  },
+  "keywords": [
+    "gmail",
+    "google-workspace",
+    "crm",
+    "gemini",
+    "apps-script"
+  ],
+  "author": "Reto Stuber",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/google-apps-script": "^2.0.8",
+    "typescript": "^6.0.2"
+  }
+}

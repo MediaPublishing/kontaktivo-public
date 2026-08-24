@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "lib": ["esnext"],
+    "target": "ES2019",
+    "module": "None",
+    "ignoreDeprecations": "6.0",
+    "outDir": "build",
+    "rootDir": "src",
+    "strict": false,
+    "noImplicitAny": false,
+    "noEmitOnError": false,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "removeComments": false,
+    "declaration": false,
+    "types": ["google-apps-script"]
+  },
+  "include": ["src/**/*.ts"]
+}
