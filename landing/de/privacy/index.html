@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutzerklärung — Kontaktivo</title>
+<meta name="description" content="Datenschutzerklärung für Kontaktivo: Welche Daten das Gmail Add-on liest, wo sie verarbeitet werden und wie du die Kontrolle behältst.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://kontaktivo.pages.dev/de/privacy/">
+<link rel="alternate" hreflang="en" href="https://kontaktivo.pages.dev/privacy/">
+<link rel="alternate" hreflang="de" href="https://kontaktivo.pages.dev/de/privacy/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%230D9488'/><text x='16' y='22' text-anchor='middle' font-size='18' font-weight='700' fill='white' font-family='system-ui'>K</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --teal:oklch(0.55 0.14 175);
+  --teal-light:oklch(0.92 0.04 175);
+  --ink:oklch(0.20 0.02 250);
+  --ink-soft:oklch(0.40 0.01 250);
+  --bg:oklch(0.985 0.003 250);
+  --bg-alt:oklch(0.965 0.005 175);
+  --border:oklch(0.88 0.005 250);
+  --display:'Bricolage Grotesque',system-ui,sans-serif;
+  --body:'Figtree',system-ui,sans-serif;
+}
+@media(prefers-color-scheme:dark){
+  :root{
+    --ink:oklch(0.92 0.01 250);
+    --ink-soft:oklch(0.65 0.01 250);
+    --bg:oklch(0.13 0.015 250);
+    --bg-alt:oklch(0.17 0.02 175);
+    --border:oklch(0.25 0.005 250);
+  }
+}
+body{font-family:var(--body);color:var(--ink);background:var(--bg);line-height:1.65;font-size:1rem}
+.wrap{max-width:760px;margin:0 auto;padding:0 clamp(1.25rem,4vw,3rem)}
+a{color:var(--teal);text-decoration:none}
+a:hover{text-decoration:underline}
+header{padding:1.25rem 0;border-bottom:1px solid var(--border)}
+.header-inner{display:flex;justify-content:space-between;align-items:center}
+.brand{font-family:var(--display);font-weight:700;font-size:1.1rem;color:var(--ink)}
+main{padding:clamp(2.5rem,6vh,4rem) 0 clamp(3rem,8vh,5rem)}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(1.8rem,3.5vw,2.4rem);letter-spacing:-0.02em;line-height:1.15;margin-bottom:.5rem}
+.updated{color:var(--ink-soft);font-size:.9rem;margin-bottom:2rem}
+h2{font-family:var(--display);font-weight:600;font-size:1.35rem;letter-spacing:-0.01em;margin:2.25rem 0 .75rem}
+h3{font-family:var(--display);font-weight:600;font-size:1.05rem;margin:1.5rem 0 .5rem}
+p{margin-bottom:1rem}
+ul,ol{margin:0 0 1rem 1.25rem}
+li{margin-bottom:.4rem}
+.table-scroll{overflow-x:auto;margin-bottom:1rem}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{text-align:left;padding:.55rem .75rem;border-bottom:1px solid var(--border);vertical-align:top}
+th{font-weight:600;background:var(--bg-alt)}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.85em;background:var(--bg-alt);padding:.1rem .35rem;border-radius:4px}
+footer{padding:2rem 0;border-top:1px solid var(--border);font-size:.85rem;color:var(--ink-soft)}
+.footer-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+.footer-links{display:flex;gap:1.5rem}
+.footer-links a{color:var(--ink-soft)}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap header-inner">
+  <a class="brand" href="/de/">Kontaktivo</a>
+  <nav class="footer-links"><a href="/">EN</a><a href="/de/terms/">Bedingungen</a></nav>
+</div>
+</header>
+
+<main>
+<div class="wrap">
+<h1>Datenschutzerklärung</h1>
+<p class="updated">Stand: 11. August 2026</p>
+
+<p>Kontaktivo ist ein kostenloses Gmail Add-on von Reto Stuber. Es hilft dir, professionelle Beziehungen zu pflegen, indem es aus deiner E-Mail-Aktivität ein Personal CRM erstellt. Diese Erklärung beschreibt, welche Daten Kontaktivo liest, wo sie verarbeitet werden und wie du die Kontrolle behältst.</p>
+
+<h2>Welche Daten Kontaktivo liest</h2>
+<p>Kontaktivo liest aus deinem Gmail-Konto:</p>
+<ul>
+  <li><strong>E-Mail-Metadaten:</strong> Absender, Empfänger, Datum und Betreff</li>
+  <li><strong>E-Mail-Inhalte:</strong> Nachrichteninhalte werden zur Zusammenfassung und Erkennung offener Antworten an Googles Gemini AI gesendet</li>
+  <li><strong>Kontaktdaten:</strong> Namen und E-Mail-Adressen aus deinen Konversationen</li>
+  <li><strong>Kalenderdaten:</strong> Lesezugriff für Meeting-Kontext</li>
+</ul>
+<p>Kontaktivo erstellt Beziehungs-Scores, Konversationszusammenfassungen über Gemini AI und Vorschläge für Follow-ups.</p>
+
+<h2>Wo deine Daten verarbeitet werden</h2>
+<div class="table-scroll">
+<table>
+  <tr><th>Daten</th><th>Ort</th></tr>
+  <tr><td>Kontaktgraph, Scores, Zusammenfassungen</td><td>Google Sheets Spreadsheet</td></tr>
+  <tr><td>Gemini API Key</td><td>Google Apps Script Properties; ein eigener Key liegt in den Properties deines Nutzers</td></tr>
+  <tr><td>Vorübergehende AI-Verarbeitung</td><td>Googles Gemini API über die Google Generative Language API</td></tr>
+  <tr><td>Optionale Profil-Anreicherung</td><td>Ein Cloud Run Dienst des Entwicklers</td></tr>
+</table>
+</div>
+<p>Die installierte Version wird vom Entwickler konfiguriert. Das umfasst das Google Sheets Spreadsheet und den Gemini API Key in den Apps Script Properties. Du kannst in den Einstellungen optional einen eigenen Gemini Key hinterlegen; er wird in deinen Apps Script User Properties gespeichert und hat Vorrang. Beim Self-Hosting entsteht das Spreadsheet in deinem eigenen Google Drive und du konfigurierst deinen eigenen Gemini API Key.</p>
+
+<h2>Google Gemini AI</h2>
+<p>Kontaktivo sendet E-Mail-Inhalte an Googles Gemini API, um Zusammenfassungen zu erstellen und offene Follow-ups zu erkennen. Teile deiner E-Mail-Inhalte werden daher auf Servern außerhalb deines Google-Kontos verarbeitet. Für diese Verarbeitung gelten die Datenschutzpraktiken und Nutzungsbedingungen von Google. Siehe <a href="https://ai.google.dev/terms">Googles Generative AI Terms</a>.</p>
+<p>Die installierte Version verwendet standardmäßig einen vom Entwickler bereitgestellten Gemini API Key. Nutzer können ihn in den Einstellungen durch einen eigenen Key ersetzen; Self-Hosting verwendet einen eigenen Key.</p>
+
+<h3>Optional: Öffentliche Profil-Anreicherung (Opt-In)</h3>
+<p>Kontaktivo enthält eine <strong>optionale</strong> Profil-Anreicherung, die öffentliche Profile zu Kontakten suchen kann. Sie ist <strong>standardmäßig deaktiviert</strong> und läuft erst nach expliziter Aktivierung in den Einstellungen.</p>
+<ul>
+  <li><strong>Was gesendet wird:</strong> nur Name und E-Mail-Adresse eines Kontakts, niemals E-Mail-Inhalte, per HTTPS an den Cloud Run Dienst des Entwicklers.</li>
+  <li><strong>Was der Dienst macht:</strong> Er leitet mögliche Nutzernamen ab, prüft öffentlich verfügbare Profilseiten auf bis zu etwa 50 Websites und bewertet Treffer mit einem Confidence-Wert.</li>
+  <li><strong>Was zurückkommt:</strong> Profillinks und Confidence-Werte werden in dein Google Sheet geschrieben.</li>
+  <li><strong>Verhalten des Dienstes:</strong> Der Prozess ist zustandslos und speichert keine Kontaktdaten in einer Datenbank. Wie bei jedem gehosteten Dienst sind technische Logs des Hosting-Providers möglich.</li>
+  <li><strong>Ratenbegrenzung:</strong> Jeder Kontakt wird höchstens alle 7 Tage angereichert; automatische nächtliche Anreicherung ist separat opt-in und verarbeitet maximal 10 Kontakte pro Nacht.</li>
+</ul>
+<p>Du kannst die Anreicherung jederzeit in den Einstellungen deaktivieren. Wenn du das Spreadsheet löschst, werden auch alle Anreicherungsdaten entfernt.</p>
+
+<h2>Was Kontaktivo nicht tut</h2>
+<ul>
+  <li>Keine Analytics- oder Nutzungsverfolgung</li>
+  <li>Keine Cookies</li>
+  <li>Keine Werbung</li>
+  <li>Kein Verkauf oder Weitergabe deiner Daten zu Werbezwecken</li>
+</ul>
+<p>Kontaktivo enthält kein Analytics- oder Tracking-SDK. Google Apps Script Exception Logging ist aktiviert; Ausführungs- und Fehlerlogs können dem Entwickler über das Google Cloud Projekt zugänglich sein.</p>
+
+<h2>Speicherdauer</h2>
+<p>Deine Daten bleiben bestehen, solange du das Google Sheets Spreadsheet behältst. Kontaktivo speichert keine separate Kopie.</p>
+
+<h2>Daten löschen</h2>
+<ol>
+  <li><strong>Spreadsheet löschen:</strong> Öffne Google Drive, finde das Kontaktivo Spreadsheet und lösche es. Damit entfernst du alle gespeicherten Kontaktdaten, Scores und Zusammenfassungen.</li>
+  <li><strong>Add-on entfernen:</strong> Gehe in Gmail zu Einstellungen &gt; Add-ons oder entferne Kontaktivo im <a href="https://workspace.google.com/marketplace">Google Workspace Marketplace</a>. Damit werden OAuth-Berechtigungen widerrufen.</li>
+  <li><strong>API-Zugriff prüfen:</strong> Öffne <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, um den Zugriff zu prüfen.</li>
+</ol>
+<p>Wenn dein Spreadsheet vom Entwickler bereitgestellt wurde und du es nicht selbst löschen kannst, kontaktiere den Entwickler mit einem Löschauftrag.</p>
+
+<h2>Angeforderte OAuth-Berechtigungen</h2>
+<div class="table-scroll">
+<table>
+  <tr><th>Scope</th><th>Zweck</th></tr>
+  <tr><td><code>gmail.readonly</code></td><td>E-Mail-Metadaten und -Inhalte für Beziehungs-Scores lesen</td></tr>
+  <tr><td><code>gmail.compose</code></td><td>Follow-up Entwürfe erstellen, wenn du das auslöst</td></tr>
+  <tr><td><code>gmail.labels</code></td><td>Beim Scan verwendete Gmail Labels lesen</td></tr>
+  <tr><td><code>gmail.addons.*</code></td><td>Sidebar Add-on ausführen und geöffnete Nachricht lesen</td></tr>
+  <tr><td><code>spreadsheets</code></td><td>Kontaktgraph und Scores in Google Sheets speichern</td></tr>
+  <tr><td><code>calendar.readonly</code></td><td>Kalendertermine für Meeting-Kontext lesen</td></tr>
+  <tr><td><code>script.external_request</code></td><td>Gemini API und optional den Anreicherungsdienst aufrufen</td></tr>
+  <tr><td><code>script.scriptapp</code> / <code>script.locale</code></td><td>Zeittrigger verwalten und Sprache erkennen</td></tr>
+  <tr><td><code>userinfo.email</code></td><td>Eigene Adresse erkennen, um gesendete von empfangenen Mails zu trennen</td></tr>
+</table>
+</div>
+<p>Das Manifest deklariert außerdem <code>cloud-platform</code>. Die aktuelle Implementierung ruft Gemini stattdessen mit einem API Key auf; dieser Scope sollte entfernt werden, sobald das bestätigt ist.</p>
+
+<h2>Deine Rechte</h2>
+<ul>
+  <li><strong>Zugriff:</strong> Du kannst dein Spreadsheet jederzeit öffnen.</li>
+  <li><strong>Löschung:</strong> Du kannst das Spreadsheet löschen.</li>
+  <li><strong>Übertragbarkeit:</strong> Du kannst das Spreadsheet in jedem von Google Sheets unterstützten Format exportieren.</li>
+  <li><strong>Datenminimierung:</strong> Nur die für Scoring und Kontext nötigen E-Mail-Daten werden verarbeitet.</li>
+</ul>
+
+<h2>Kontakt</h2>
+<p><strong>Entwickler:</strong> Reto Stuber<br><strong>E-Mail:</strong> webonomy@gmail.com<br><strong>Standort:</strong> Brooklyn, NY, USA</p>
+
+<h2>Änderungen dieser Erklärung</h2>
+<p>Aktualisierungen werden im Projekt-Repository veröffentlicht. Fortgesetzte Nutzung nach einer Änderung gilt als Zustimmung. Bei wesentlichen Änderungen der Datenverarbeitung gibt es einen Hinweis im Add-on oder Repository.</p>
+</div>
+</main>
+
+<footer>
+<div class="wrap footer-inner">
+  <div>Kontaktivo</div>
+  <div class="footer-links">
+    <a href="https://github.com/MediaPublishing/kontaktivo-public">GitHub</a>
+    <a href="/de/privacy/">Datenschutz</a>
+    <a href="/de/terms/">Bedingungen</a>
+  </div>
+</div>
+</footer>
+</body>
+</html>
