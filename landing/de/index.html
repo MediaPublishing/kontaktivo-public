@@ -136,12 +136,13 @@ footer{padding:2rem 0;border-top:1px solid oklch(0.88 0.005 250)}
 
 /* === SCROLL REVEAL === */
 @media(prefers-reduced-motion:no-preference){
-  .reveal{opacity:0;transform:translateY(20px);transition:opacity 0.6s cubic-bezier(0.16,1,0.3,1),transform 0.6s cubic-bezier(0.16,1,0.3,1)}
-  .reveal.visible{opacity:1;transform:none}
+  .js .reveal{opacity:0;transform:translateY(20px);transition:opacity 0.6s cubic-bezier(0.16,1,0.3,1),transform 0.6s cubic-bezier(0.16,1,0.3,1)}
+  .js .reveal.visible{opacity:1;transform:none}
 }
 </style>
 </head>
 <body>
+<script>document.documentElement.classList.add('js');</script>
 <div class="lang-switch" role="navigation" aria-label="Sprache" style="position:fixed;top:1rem;right:1rem;z-index:100;display:flex;gap:.25rem;background:var(--surface);border-radius:100px;padding:.25rem;box-shadow:0 1px 4px rgba(0,0,0,.08)">
   <a href="/" style="padding:.35rem .75rem;border-radius:100px;color:var(--ink-soft);font-weight:600;font-size:.85rem;text-decoration:none">EN</a>
   <a href="/de/" style="padding:.35rem .75rem;border-radius:100px;background:var(--teal);color:#fff;font-weight:600;font-size:.85rem;text-decoration:none">DE</a>
@@ -161,7 +162,7 @@ footer{padding:2rem 0;border-top:1px solid oklch(0.88 0.005 250)}
   </div>
   <div class="hero-visual">
     <div class="sidebar-mock">
-      <h3>6 Kontakte brauchen Aufmerksamkeit</h3>
+      <h3>3 Kontakte brauchen Aufmerksamkeit</h3>
       <div class="mock-item">
         <span class="mock-emoji">&#x1F525;</span>
         <div>
@@ -305,8 +306,8 @@ footer{padding:2rem 0;border-top:1px solid oklch(0.88 0.005 250)}
   <div>Kontaktivo</div>
   <div class="footer-links">
     <a href="https://github.com/MediaPublishing/kontaktivo-public">GitHub</a>
-    <a href="/privacy/">Datenschutz</a>
-    <a href="/terms/">Bedingungen</a>
+    <a href="/de/privacy/">Datenschutz</a>
+    <a href="/de/terms/">Bedingungen</a>
   </div>
 </div>
 </footer>
@@ -316,6 +317,8 @@ footer{padding:2rem 0;border-top:1px solid oklch(0.88 0.005 250)}
 if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
   const obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}})},{threshold:0.15});
   document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+}else{
+  document.querySelectorAll('.reveal').forEach(el=>el.classList.add('visible'));
 }
 </script>
 </body>
